@@ -1,0 +1,12 @@
+{
+  "name": "xpbet-bot-service",
+  "version": "1.0.0",
+  "description": "xpBet Roblox trade watcher bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0"
+  }
+}

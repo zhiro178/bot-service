@@ -1,0 +1,8 @@
+{
+  "depositUrl": "https://ltjpnxkkrjcwpuhccqyc.supabase.co/functions/v1/bot-deposit",
+  "withdrawPollUrl": "https://ltjpnxkkrjcwpuhccqyc.supabase.co/functions/v1/bot-withdraw",
+  "withdrawCompleteUrl": "https://ltjpnxkkrjcwpuhccqyc.supabase.co/functions/v1/bot-withdraw",
+  "botApiKey": "YOUR_BOT_API_KEY_HERE",
+  "pollIntervalMs": 5000,
+  "robloxCookie": "YOUR_ROBLOX_COOKIE_HERE"
+}
